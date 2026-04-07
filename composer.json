@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/omnichannel-contact-center",
+    "description": "Omnichannel Contact Center",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "omnichannel",
+        "contact",
+        "center"
+    ],
+    "homepage": "https://vicistack.com/blog/omnichannel-contact-center/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\OmnichannelContactCenter\\": "src/"
+        }
+    }
+}
